@@ -7,4 +7,10 @@ Password = ""
 
 for i in range(Password_length):
     Password += random.choice(Characters)
-print("Your randomly generated password for {} characters is: {}".format(Password_length, Password))
+    
+if Password_length.isadigit():     
+ print("Your randomly generated password for {} characters is: {}".format(Password_length, Password))
+elif Password_length < 8:
+    print("Error! Password length must be at least 8 characters, for security reasons.")
+else:
+    print("Error! Please enter a valid number for the password length.")   
